@@ -1,0 +1,11 @@
+/* list style Properties
+... list-style-type values (circle , disc , square , upper-roman , Lower-roman , upper-alpha , lower-aplha)
+... list-style-image url('image.gif')
+... list-style-position values (inside , outside) */
+
+ul{
+    list-style-type: square;
+    list-style-position: inside;
+    list-style-image: url(../images/icons8-favicon-48.png);
+    
+}

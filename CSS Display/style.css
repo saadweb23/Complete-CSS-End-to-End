@@ -1,0 +1,13 @@
+h1{
+    display: inline;
+}
+
+a{
+    display: block;
+}
+
+/* display inline-block means that the element is inline but you have to apply the properties of block level elements */
+
+h2{
+    display: inline-block;
+}

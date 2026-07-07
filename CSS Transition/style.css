@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}   
+
+.container {
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition-property: all;
+    transition-duration: 3s;
+    /* transition-delay: 1s; */
+    transition-timing-function: linear;
+}
+
+.container:hover {
+    background-color: tomato;
+    border-radius: 50%;
+     
+}

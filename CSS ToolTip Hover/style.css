@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p{
+    display: none;
+}
+
+.box1{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.box2{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.box1:hover p{
+    display: block;
+    padding:10px ;
+    background-color: aqua;
+}
+
+.box2:hover p{
+    display: block;
+    padding: 10px;
+    background-color: tomato;
+}

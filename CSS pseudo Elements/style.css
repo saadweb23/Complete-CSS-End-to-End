@@ -1,0 +1,42 @@
+/* text pseudo elements  */
+/* ::first-line , ::first-letter */
+
+/* change the background color of paragraph when seelct it */
+p::selection{
+    background-color: tomato;
+    color: black;
+}
+
+
+
+.firstpara::first-line{
+    color: white;
+    background-color: black;
+    white-space: nowrap;
+}
+
+.sndpara::first-letter{
+    color: red;
+    font-size: 20px;
+    border: 1px solid red;
+}
+
+/* before and after pseudo element */
+
+h1::before{
+    content: "Hello world of Programming";
+    display: block;
+
+}
+
+h1::after{
+    content: "Senior MernStack Developer with 5+ Years of Experiance";
+    display: block;
+}
+
+/* ::marker is basically the list item bullet points */
+
+::marker{
+    color: red;
+    font-size: 30px;
+}

@@ -1,0 +1,16 @@
+p{
+    /* text-align: center; */
+    /* text-align: right; */
+    text-align: justify;
+    text-align-last: center;
+    line-height:3;
+    letter-spacing: 2px;
+    word-spacing: 2px;
+    /* text indent paragraph ki first line mn indentation dy deta hy */
+    text-indent: 20px;
+    /* whitespcae vlaues (nowrap and pre-wrap)
+    pre-wrap ka mtlab hy spaces ko bhi preserve kry ga or paragpah ko wrap bhi kryga */
+    white-space:pre-wrap;
+    text-shadow: 1px 1px 3px red;
+    
+}

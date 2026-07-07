@@ -1,0 +1,22 @@
+/* Selector Specificity
+!important > Inline CSS > Id Selector > Class Selector > Element selector */
+
+
+
+p{
+    background-color: aqua !important;
+    color: black !important;
+    font-size: 20px;
+}
+
+#pid{
+    background-color: blueviolet;
+    color: black;
+    padding: 10px;
+}
+
+.pcls{
+    background-color: burlywood;
+    color: azure;
+    padding: 10px;
+}

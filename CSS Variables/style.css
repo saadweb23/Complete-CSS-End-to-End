@@ -1,0 +1,20 @@
+/* the following method is used to define the variable in root class
+ --variable-name: vlaue; like this you have to define the variable */
+
+:root{
+    --main-color:blue;
+    --color:black;
+    --bg-color:tomato;
+}
+
+h1{
+    color: var(--color);
+    background-color: var(--bg-color);
+}
+
+button{
+    color: var(--color);
+    background-color: var(--bg-color);
+    border: none;
+    padding: 10px;
+}

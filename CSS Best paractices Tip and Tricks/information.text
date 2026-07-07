@@ -1,0 +1,40 @@
+CSS Best paractices Information
+
+============================(wrong approach)==============================
+.container{
+    width:1200px;
+}
+
+=============================(Excellent approach)==========================
+.container{
+    max-width:1200px;
+    width:100%;
+
+}
+
+=======================(Rule:1 width kabhi fixed mat do)=========================
+....width:500px;  (wrong approach)
+....width:100%; max-width:500px; (Excellent approach)
+
+=======================(Rule:2 height fixed mat do)==============================
+height:600px; (agr content zayda ho gya to wo overflow kr jaye ga)
+min-height:600px; (iska mltab hy minimum height itni rhy gi agr content zyada huwa to height automatic brh jaye gi)
+
+========================(Rule:3 margin or Padding kelye)============================
+padding:20px -> (wrong approach)
+padding:1rem -> (Excellent appraoch) 
+
+========================(Rule:4 Font-size)==========================================
+font-size:20px --> (wrong approach)
+font-size:1.5rem --> (Excellent approach)
+
+==========================(Rule:5 Images)===========================================
+width:100px --> (Wrong approach)
+
+img{
+    width:100%;
+    max-width:500px;
+    display:block;
+}
+
+

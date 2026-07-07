@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+[href="https://youtube.com"]{
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: transparent;
+    color: black;
+    border: 1px solid black;
+    
+    
+}
+
+/* style on the basis of word */
+
+[class~="facebook"]{
+    padding: 20px;
+    background-color: tomato;
+    color: black;
+}
+
+/* exact vlaue ya vlaue ky baad hyphen */
+
+[lang|="en-US"]{
+    background-color: aqua;
+    color: black;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/* starts with */
+[href^="http"]{
+    color: white;
+    background-color: black;
+    
+}
+
+/* ends wiht */
+[href$=".live"]{
+    background-color: burlywood;
+    column-rule: black;
+    padding: 10px;
+    border: 1px solid red;
+}

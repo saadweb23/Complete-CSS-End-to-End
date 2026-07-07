@@ -1,0 +1,6 @@
+/* opacity defines the transparency of element 
+its value always between 0 to 1 */
+
+img{
+    opacity: 0.5;
+}

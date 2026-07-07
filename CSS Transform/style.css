@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 300px;
+    height: 200px;
+    background-color: tomato;
+    border: 1px solid black;
+    border-radius: 10px;
+    transition: all 2s;
+    margin: 50px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+   
+}
+
+.container:hover{
+
+    /* scale property mn hum 2 3 4 ya jo bhi vlaye pass krty hny uska mtalb hota hy agr mny 2 pass pass kia to wo apni height or width la 2 times ho jaye double ho jye ga */
+     transform: scale(2);
+     cursor: pointer;
+}

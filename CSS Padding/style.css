@@ -1,0 +1,14 @@
+/* padding is the inner space of any box or element */
+/* padding is the shortend property applied on all sides */
+/* padding-top
+padding-right
+padding-left
+padding-bottom */
+
+.container{
+    background-color: tomato;
+    padding-top: 30px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 40px;
+}

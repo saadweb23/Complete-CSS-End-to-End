@@ -1,0 +1,49 @@
+/* hover and active pseudo class */
+
+button:hover{
+    padding: 10px;
+    background-color: tomato;
+    color: black;
+    border: 1px solid black;
+}
+
+button:active{
+    padding: 20px;
+    background-color: tomato;
+    color: black;
+    border: 1px solid black;
+    border-radius: 30px;
+
+}
+
+/* focus pseudo class on input */
+
+input:focus{
+    outline: 2px solid blue;
+    border-radius: 10px;
+    border: none;
+}
+
+/* link and visited pseudo class */
+
+a:link{
+    color: tomato;
+}
+
+a:visited{
+    color: cornflowerblue;
+}
+
+/* structural pseudo classes */
+
+li:first-child{
+    color: blue;
+
+}
+li:last-child{
+    color: green;
+}
+
+li:nth-child(3){
+    color: brown;
+}

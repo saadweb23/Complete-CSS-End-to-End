@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: grid;
+    /* height: 700px; */
+    grid-template-columns: repeat(autofill , minmax(200px , 1fr));
+    grid-template-rows: repeat(4 , 150px);
+    border: 2px solid red;
+    gap: 10px;
+    /* grid-auto-flow: dense;
+    place-content: center center;
+    place-items: center center
+    ; */
+    /* grid-auto-flow: column; that is used for directon of grids */
+    /* grid-auto-columns: 150px; */
+    /* justify-items:center;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+     */
+
+
+
+}
+
+/* .item{
+    border: 1px solid red;
+    width: 100px;
+    height: 100px;
+    
+} */
+
+ /* .item1{
+    grid-column: 1/ span 5;
+    background-color: red;
+    /* justify-self: start;
+    align-self: flex-start;
+     */
+     /* place-self: start start; */
+    
+    
+/* }
+
+.item2{
+    grid-row: 2/4;
+    background-color: green;
+    
+}
+
+.item3{
+    grid-column: 2/5;
+    background-color: blue;
+}
+.item4{
+    background-color: blueviolet;
+    grid-column: 1/5;
+}
+
+.item5{
+    background-color: brown;
+}
+
+.item6{
+    background-color: yellow;
+}
+
+.item7{
+    /* grid-column: 1/5; */
+    /* background-color: aqua;
+}   */

@@ -1,0 +1,30 @@
+.parent p{
+    background-color: aqua;
+}
+
+/* child selectors */
+
+.container > h2{
+    background-color: tomato;
+    color: black;
+    border: 2PX solid red;
+}
+
+/* next sibling selectors */
+
+.sibling + h3{
+    background-color: blueviolet;
+    padding:10px;
+    border: 2px solid blue;
+
+}
+
+/* subsequent selectors */
+
+.subsequent ~ p{
+    background-color: black;
+    color: white;
+    margin: 10px;
+    border: 1px solid white;
+    padding: 10px;
+}

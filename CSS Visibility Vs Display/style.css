@@ -1,0 +1,17 @@
+.container{
+    width: 20%;
+    height: 200px;
+    background-color: tomato;
+    border: 1px solid red;
+    display: inline-block;
+    /* display: none; */
+    visibility: hidden;
+}
+
+.container2{
+    width: 20%;
+    height: 200px;
+    background-color: blueviolet;
+    border: 1px solid black;
+    display: inline-block;
+}

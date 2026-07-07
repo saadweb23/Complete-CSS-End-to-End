@@ -1,0 +1,15 @@
+/* margin is the shortend property 
+
+margin-top
+margin-right
+margin-bottom
+margin-left*/
+
+.container{
+    background-color: tomato;
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    
+}

@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+.navbar{
+    display: none;
+}
+
+.btn-header{
+    display: none;
+}
+
+/* hamburger */
+
+
+.menu-items{
+    display: none;
+    position:absolute ;
+    left: 0;
+    top: 0;
+    right: 0;
+    padding: 4rem 1rem;
+    list-style-type: none;
+    background-color: rgba(0, 0, 0, 0.459);
+    z-index: -1;
+    
+}
+
+[for="menu-icon"]{
+    font-size: 20px;
+}
+
+.hamburger-menu input[type="checkbox"]:checked ~ .menu-items{
+    display: block;
+    
+}
+
+.input-checkbox{
+    display: none;
+}
+
+.menu-items .menu-item{
+    margin-bottom: 0.8rem;
+    
+    
+}
+
+.menu-items .menu-item a{
+    color: white;
+    text-decoration: none;
+}
+
+.menu-items .menu-item a:hover{
+    color: orangered;
+}
